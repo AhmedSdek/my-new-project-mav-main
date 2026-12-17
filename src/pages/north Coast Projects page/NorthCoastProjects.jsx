@@ -150,7 +150,7 @@ function NorthCoastProjects() {
             <Typography variant="h4" sx={{ fontWeight: 900, color: "#1e4164" }}>
               {lang === "ar" ? "استكشف " : "EXPLORE "}
               <span style={{ color: "#ff6e19" }}>
-                {lang === "ar" ? "الساحل الشمالي" : "NORTH COAST"}
+                {lang === "ar" ? "وحدات صيفيه" : "Summer Units"}
               </span>
             </Typography>
           </Box>
